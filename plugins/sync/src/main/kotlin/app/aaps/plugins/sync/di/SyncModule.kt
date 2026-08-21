@@ -78,6 +78,7 @@ abstract class SyncModule {
         @ContributesAndroidInjector abstract fun contributesDataSyncWorker(): DataSyncWorker
 
         @ContributesAndroidInjector abstract fun contributesTidepoolFragment(): TidepoolFragment
+        @ContributesAndroidInjector abstract fun contributesAuthFlowInActivity(): AuthFlowIn
         @ContributesAndroidInjector abstract fun contributesXdripFragment(): XdripFragment
         @ContributesAndroidInjector abstract fun contributesXdripDataSyncWorker(): XdripDataSyncWorker
         @ContributesAndroidInjector abstract fun contributesWearFragment(): WearFragment
@@ -88,15 +89,6 @@ abstract class SyncModule {
         @ContributesAndroidInjector abstract fun contributesBangleJSService(): BangleJSService
         @ContributesAndroidInjector abstract fun contributesBangleJSFragment(): BangleJSFragment
     }
-
-    @ContributesAndroidInjector abstract fun contributesTidepoolFragment(): TidepoolFragment
-    @ContributesAndroidInjector abstract fun contributesAuthFlowInActivity(): AuthFlowIn
-    @ContributesAndroidInjector abstract fun contributesXdripFragment(): XdripFragment
-    @ContributesAndroidInjector abstract fun contributesXdripDataSyncWorker(): XdripDataSyncWorker
-    @ContributesAndroidInjector abstract fun contributesWearFragment(): WearFragment
-    @ContributesAndroidInjector abstract fun contributesWearDataReceiver(): WearDataReceiver
-    @ContributesAndroidInjector abstract fun contributesWatchUpdaterService(): DataLayerListenerServiceMobile
-    @ContributesAndroidInjector abstract fun contributesCustomWatchfaceInfosActivity(): CwfInfosActivity
 
     @Module
     open class Provide {
